@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "vortex",
+  "version": "1.0.0",
+  "name": "Vortex",
+  "description": "Vortex client for Minecraft 1.21.4 Fabric",
+  "authors": [
+    "VortexDev"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.vortex.VortexClient"
+    ]
+  },
+  "mixins": [
+    "vortex.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.10",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
